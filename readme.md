@@ -2,7 +2,7 @@
 
 Hello! I'm **ASIIMIRE PRAISE** (@asiimirepraise), a passionate developer who loves building creative and impactful solutions using a wide range of technologies.
 
-# 💻 Tech Stack:
+# Tech Stack:
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-%23FF6F00.svg?style=for-the-badge&logo=machine-learning&logoColor=white)  
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) 
@@ -34,14 +34,14 @@ Hello! I'm **ASIIMIRE PRAISE** (@asiimirepraise), a passionate developer who lov
 ![Excel](https://img.shields.io/badge/Excel-%23143701.svg?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 
 
-## 🌟 About Me
+## About Me
 
-- 👀 **Interests:** Software Development, Machine Learning and Data Science.
-- 🌱 **Skills:** Python, CSS, HTML, Js, Dart, Flutter, Django,  C, PHP, React.
-- 💞️ **Collaboration:** Always looking to collaborate on innovative projects.
-- 📫 **Contact:** [praiseasiimire38@gmail.com](mailto:praiseasiimire38@gmail.com), +256740912579,+256786733562.
+- **Interests:** Software Development, Machine Learning and Data Science.
+- **Skills:** Python, CSS, HTML, Js, Dart, Flutter, Django,  C, PHP, React.
+- **Collaboration:** Always looking to collaborate on innovative projects.
+- **Contact:** [praiseasiimire38@gmail.com](mailto:praiseasiimire38@gmail.com), +256740912579.
 
-## 🛠️ Soft-Skills and Abilities
+## Soft-Skills and Abilities
 - Problem-solving skills
 - Critical Thinking
 - Teamwork and Collaboration
@@ -50,7 +50,7 @@ Hello! I'm **ASIIMIRE PRAISE** (@asiimirepraise), a passionate developer who lov
 - Continuous Learning
 
 
-## 🌍 Location and Contact
+## Location and Contact
 
 - **Location:** Kampala, Uganda
 - **Email:** [praiseasiimire38@gmail.com](mailto:praiseasiimire38@gmail.com)
