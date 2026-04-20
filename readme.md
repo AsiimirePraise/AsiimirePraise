@@ -1,6 +1,6 @@
 # Welcome to My GitHub Profile!
 
-Hello! I'm **ASIIMIRE PRAISE** (@asiimirepraise), a passionate developer who loves building creative and impactful solutions using a wide range of technologies.
+Hello! I'm **ASIIMIRE PRAISE** (@asiimirepraise), a passionate software developer who loves building creative and impactful solutions using a wide range of technologies.
 
 # Tech Stack:
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
