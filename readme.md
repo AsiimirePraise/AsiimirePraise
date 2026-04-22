@@ -9,6 +9,7 @@ Hello! I'm **ASIIMIRE PRAISE** (@asiimirepraise), a passionate software develope
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) 
 ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) 
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) 
 ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) 
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
 ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) 
@@ -36,7 +37,7 @@ Hello! I'm **ASIIMIRE PRAISE** (@asiimirepraise), a passionate software develope
 ## About Me
 
 - **Interests:** Software Development, Machine Learning and Data Science.
-- **Skills:** Python, CSS, HTML, Js, Dart, Flutter, Django,  C, PHP, React.
+- **Skills:** Python, CSS, HTML, Js, TypeScript, Dart, Flutter, Django, Java, C, PHP, React.
 - **Collaboration:** Always looking to collaborate on innovative projects.
 - **Contact:** [praiseasiimire38@gmail.com](mailto:praiseasiimire38@gmail.com), +256740912579.
 
@@ -55,8 +56,11 @@ Hello! I'm **ASIIMIRE PRAISE** (@asiimirepraise), a passionate software develope
 - **Email:** [praiseasiimire38@gmail.com](mailto:praiseasiimire38@gmail.com)
 - **Phone:** +256740912579
 
+## Languages Used Across My Repositories
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=asiimirepraise&layout=compact&theme=tokyonight&langs_count=12&hide_border=true&include_langs=python,javascript,typescript,dart,java,dart,php,c,html,css)](https://github.com/asiimirepraise?tab=repositories)
+
 ## 🤝 Let's Connect:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/praise-asiimire/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=purple)](https://github.com/asiimirepraise)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2325D366.svg?logo=whatsapp&logoColor=white)](https://wa.me/+256740912579)
-
